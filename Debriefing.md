@@ -6,7 +6,7 @@ The Volkskrant is a dutch newspaper. Originally the Volkskrant started as a Roma
 
 ## Parking datasets
 
-The Volkskrant has provided us with 37 datasets from the RDW (Netherlands Vehicle Authority) that contains information about parking spots in the Netherlands. The datasets contains various information about parking spots varying from price to parking area policy. The datasets are 'dirty' and our job is to 'clean' up these datasets using functional patterns which will eventually make it for uspossible to recognize patterns in the data and create data visualizations from the data. 
+The Volkskrant has provided us with 37 datasets from the RDW (Netherlands Vehicle Authority) that contains information about parking spots in the Netherlands. The datasets contains various information about parking spots varying from price to parking area policy. The datasets are 'dirty' and our job is to 'clean' up these datasets using functional patterns which will eventually make it for possible to recognize patterns in the data and create data visualizations from the data. 
 
 ## Deliverables
 
