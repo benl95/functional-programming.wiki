@@ -2,7 +2,7 @@
 
 ## Volkskrant
 
-The Volkskrant is a dutch newspaper. Originally the Volkskrant started as a Roman Catholic newspaper and at present they are a newspapers that deviates towards the right-wing politics. In the presentation the Volkskrant claims that they publicize objective journalism by basing their articles on research. 
+The Volkskrant is a dutch newspaper. Originally the Volkskrant started as a Roman Catholic newspaper and at present they are a newspapers that deviates towards the right-wing politics. In the presentation given to us the Volkskrant claims that they publicize objective journalism by basing their articles on research. 
 
 ## Parking datasets
 
