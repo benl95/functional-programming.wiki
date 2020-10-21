@@ -1,6 +1,6 @@
 # Standup 1
 
-## what did I do
+## What did I do
 
 In the morning I followed the tech and terminal recap. Although I know most of the information that was given during the recap, it is still a nice refreshment because the last time I did any coding was during my intern. 
 
