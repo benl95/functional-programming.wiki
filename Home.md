@@ -2,5 +2,13 @@ Welcome to the functional-programming wiki!
 
 ## Table of contents
 
-1. [Daily standups](https://github.com/benl95/functional-programming/wiki/Daily-standups)
-2. [Debriefing](https://github.com/benl95/functional-programming/wiki/Debriefing)
+**Process and research**
+
+* **[Debriefing](https://github.com/benl95/functional-programming/wiki/1.-Debriefing)**
+* **[Functional programming research](https://github.com/benl95/functional-programming/wiki/2.-Functional-programming-research)**
+* **[Daily standups](https://github.com/benl95/functional-programming/wiki/Daily-standups)**
+
+**Functional patterns**
+
+* **[Importing JSON](https://github.com/benl95/functional-programming/wiki/4.-Importing-JSON)**
+* **[Cleaning up data](https://github.com/benl95/functional-programming/wiki/5.-Cleaning-up-data)**
