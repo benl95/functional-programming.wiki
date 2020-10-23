@@ -6,3 +6,5 @@
 
 **Functional patterns**
 
+* [1. Importing JSON](https://github.com/benl95/functional-programming/wiki/4.-Importing-JSON)
+* [2. Cleaning up data](https://github.com/benl95/functional-programming/wiki/5.-Cleaning-up-data)
