@@ -9,6 +9,8 @@
 * **[Importing JSON](https://github.com/benl95/functional-programming/wiki/4.-Importing-JSON)**
 * **[Cleaning up data](https://github.com/benl95/functional-programming/wiki/5.-Cleaning-up-data)**
 
-**RDW Data**
+**RDW Concept**
+
+* **[RDW Concept](https://github.com/benl95/functional-programming/wiki/6.-RDW-Concept)**
 
 
